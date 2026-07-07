@@ -1,0 +1,16 @@
+{
+  "name": "presidential-schedule-api",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON API and CLI for the US president's public schedule and press briefings",
+  "author": "Pheazant1",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/schedule.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js"
+  }
+}
